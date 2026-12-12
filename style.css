@@ -1,1 +1,13 @@
 *{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:24px;font-family:system-ui,sans-serif;background:linear-gradient(135deg,#e5f2ec,#f8faf9);color:#18382e}.card{width:100%;max-width:540px;background:white;border:1px solid #dce8e1;border-radius:24px;padding:36px;box-shadow:0 18px 60px #18382e12}.tag{font-size:11px;font-weight:700;letter-spacing:2px;color:#247454}h1{font-size:32px;margin:12px 0}p{color:#52665e;line-height:1.6}form{display:grid;gap:10px;margin-top:26px}label,dt{font-size:14px;font-weight:650}input,textarea{width:100%;font:inherit;border:1px solid #cbd9d1;border-radius:10px;padding:13px;margin-bottom:8px;background:#fafcfb;color:inherit}textarea{resize:vertical}input:focus,textarea:focus{outline:2px solid #398a68;outline-offset:2px}button,.button{display:block;width:100%;border:0;border-radius:10px;padding:14px;background:#216b4e;color:white;font:inherit;font-weight:650;text-align:center;text-decoration:none;cursor:pointer}button:hover,.button:hover{background:#174e39}.note,footer{font-size:12px;color:#52665e}footer{text-align:center;margin-top:22px}dl{background:#f2f7f4;padding:20px;border-radius:12px}dd{margin:6px 0 18px;overflow-wrap:anywhere}dd:last-child{margin-bottom:0}@media(max-width:480px){.card{padding:24px}h1{font-size:27px}}
+
+nav {display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:0 0 20px; max-width:720px;}
+nav a {font-size:13px; font-weight:600; color:#216b4e; text-decoration:none; background:#fff; border:1px solid #dce8e1; border-radius:9px; padding:9px 12px;}
+nav a:hover {background:#e5f2ec;}
+select {width:100%; font:inherit; border:1px solid #cbd9d1; border-radius:10px; padding:13px; background:#fafcfb; color:inherit;}
+.errors {background:#fff2f1; color:#9b2929; padding:16px 24px; border-radius:10px;}
+details {border-top:1px solid #dce8e1; margin-top:18px; padding-top:14px;}
+summary {cursor:pointer; font-size:13px; color:#216b4e; font-weight:650;}
+details form {margin-top:10px;}
+.secondary {background:#e5f2ec; color:#216b4e;}
+.secondary:hover {background:#d4e8dd;}
+h2 {font-size:19px;}
