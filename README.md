@@ -1,41 +1,158 @@
 # Buku Tamu Digital V2 — PjBL 1
-M. Yazid | A12.2025.07396 | Pemrograman Web Dasar
 
-Aplikasi HTML, CSS dan PHP tanpa database. Form utama mengirim nama, email dan pesan dengan POST; server memvalidasi lalu menampilkan respons. Demo GET/POST menggunakan data fiktif, latihan PHP dan cek lingkungan merupakan tambahan belajar, bukan syarat jumlah file.
+**M. Yazid | A12.2025.07396 | Kelas A12.6301 | Pemrograman Web Dasar**
 
-## Menjalankan
-- XAMPP macOS: salin isi proyek ke folder htdocs/buku-tamu 2, jalankan Apache, buka http://localhost/buku-tamu%202/ (sesuaikan port).
-- Alternatif dari folder proyek: `php -S localhost:8000` atau `/Applications/XAMPP/xamppfiles/bin/php -S localhost:8000` jika PHP CLI bawaan XAMPP tersedia.
-- Jangan gunakan Live Server untuk PHP. Tidak perlu Node.js atau MySQL.
+## 1. Website Demo
 
-## Struktur
+**Website Online:**
+
+http://buku-tamu-yazid.nfy.fyi/buku-tamu%202/
+
+**Repository GitHub:**
+
+https://github.com/MYazid6661/buku-tamu-pjbl1
+
+**Video Demonstrasi YouTube:**
+
+https://youtu.be/CFQAkjvMwbU
+
+## 2. Deskripsi Proyek
+
+Buku Tamu Digital V2 merupakan aplikasi berbasis HTML, CSS, dan PHP tanpa menggunakan database.
+
+Aplikasi menyediakan formulir untuk memasukkan nama, alamat email, dan pesan pengunjung. Data dikirim menggunakan metode POST, kemudian diproses oleh PHP melalui pemeriksaan input dan validasi sebelum hasilnya ditampilkan.
+
+Selain formulir utama, tersedia fitur tambahan untuk mempelajari metode GET dan POST, variabel, array, percabangan, perulangan, serta pemeriksaan lingkungan PHP.
+
+## 3. Fitur Aplikasi
+
+- Formulir buku tamu digital.
+- Pengiriman data menggunakan metode POST.
+- Validasi nama, email, dan pesan.
+- Pengamanan output menggunakan htmlspecialchars.
+- Validasi email menggunakan filter_var.
+- Demonstrasi GET dan POST.
+- Latihan dasar pemrograman PHP.
+- Pemeriksaan lingkungan PHP.
+
+## 4. Teknologi yang Digunakan
+
+- HTML
+- CSS
+- PHP
+- HTTP GET dan POST
+
+Aplikasi tidak memerlukan Node.js maupun MySQL.
+
+## 5. Menjalankan Aplikasi Secara Lokal
+
+Untuk menjalankan aplikasi menggunakan XAMPP macOS:
+
+1. Salin folder proyek ke direktori htdocs.
+2. Pastikan nama folder adalah `buku-tamu 2`.
+3. Jalankan Apache melalui XAMPP.
+4. Buka browser.
+5. Masukkan alamat:
+
+`http://localhost/buku-tamu%202/`
+
+Alternatif melalui terminal:
+
+`php -S localhost:8000`
+
+Kemudian buka `http://localhost:8000`.
+
+Live Server tidak digunakan untuk menjalankan PHP.
+
+## 6. Struktur File dan Fungsinya
+
 | File | Fungsi |
 |---|---|
-| index.php | Form utama POST dan tombol pengujian server |
-| proses.php | $_POST, validasi, array, foreach dan respons |
-| functions.php | Pengambilan input, escape output dan pemeriksaan metode |
-| form_get.php / proses_get.php | Demonstrasi GET dan $_GET |
-| form_post.php / proses_post.php | Demonstrasi POST dan $_POST |
-| latihan.php | Variabel, array, if/else dan foreach |
-| cek-lingkungan.php | Pemeriksaan PHP lokal |
+| index.php | Halaman utama dan formulir POST |
+| proses.php | Memproses POST, validasi, array, foreach, dan respons |
+| functions.php | Fungsi pengambilan input dan escape output |
+| form_get.php | Formulir demonstrasi GET |
+| proses_get.php | Memproses data GET |
+| form_post.php | Formulir demonstrasi POST |
+| proses_post.php | Memproses data POST |
+| latihan.php | Latihan variabel, array, if/else, dan foreach |
+| cek-lingkungan.php | Pemeriksaan lingkungan PHP |
 | style.css | Tampilan responsif |
-| .gitignore | Abaikan file lokal |
-| README.md | Dokumentasi |
+| .gitignore | Mengabaikan file lokal tertentu |
+| README.md | Dokumentasi proyek |
 
-## Materi video
-Fokus pada form POST, $_POST, output PHP, htmlspecialchars dan filter_var(FILTER_VALIDATE_EMAIL). Form utama menggunakan required dan type=email. Tombol uji email tidak valid mengirim data fiktif melalui form terpisah dengan novalidate sehingga validasi PHP benar-benar dapat dibuktikan. Respons kesalahan memakai HTTP 422. POST tidak menyimpan data dan bukan enkripsi.
+## 7. Materi Pemrograman yang Diterapkan
 
-## Pengujian mandiri
-1. Isi nama, email valid, pesan; kirim dan bandingkan hasil.
-2. Form kosong atau email salah: browser menolak.
-3. Buka bagian Uji validasi server dan klik tombol: server menampilkan Alamat email tidak valid.
-4. Pesan `<b>Halo</b>` harus tampil sebagai teks.
-5. Demo GET: parameter alias dan topik terlihat pada URL; demo POST: parameter tidak muncul di URL.
-6. Akses proses.php secara langsung: kembali ke halaman utama.
-7. Buka latihan dan cek PHP melalui navigasi.
+**a. Metode POST**
 
-## Pengumpulan
-Repository yang sudah ada: https://github.com/MYazid6661/buku-tamu-pjbl1
-Commit perubahan V2 setelah pengujian. Video maksimal tiga menit dengan wajah terlihat sepanjang video; unggah Unlisted. Masukkan kedua link ke satu PDF untuk Assignment Kulino.
+Digunakan untuk mengirim data formulir ke halaman pemrosesan PHP tanpa menampilkan nilai input sebagai parameter URL.
 
-Catatan: pengembangan berdasarkan RPS dan pengumuman dosen; file modul yang tersedia ternyata halaman login Kulino, sehingga isi modul belum dapat diperiksa.
+**b. Variabel $_POST**
+
+Digunakan untuk mengambil data yang dikirim melalui formulir menggunakan metode POST.
+
+**c. Validasi Data**
+
+Menggunakan required dan type="email" pada formulir serta pemeriksaan tambahan di sisi server.
+
+**d. htmlspecialchars()**
+
+Digunakan untuk mengamankan output agar karakter khusus tidak ditafsirkan sebagai kode HTML.
+
+**e. filter_var()**
+
+Digunakan untuk memeriksa format email menggunakan FILTER_VALIDATE_EMAIL.
+
+**f. Array dan foreach**
+
+Digunakan sebagai materi tambahan dalam pengolahan dan penampilan data.
+
+**g. HTTP Response 422**
+
+Digunakan ketika data tidak memenuhi ketentuan validasi server.
+
+## 8. Pengujian Aplikasi
+
+1. Mengisi nama, email valid, dan pesan.
+2. Mencoba mengirim formulir kosong.
+3. Memasukkan format email yang tidak valid.
+4. Menggunakan tombol pengujian validasi server.
+5. Memasukkan teks `<b>Halo</b>` untuk memastikan output ditampilkan sebagai teks.
+6. Mencoba demonstrasi GET dan POST.
+7. Mengakses halaman proses secara langsung.
+8. Membuka halaman latihan PHP dan pemeriksaan lingkungan.
+
+## 9. Video Demonstrasi
+
+Video demonstrasi memperlihatkan tampilan aplikasi, pengisian formulir, pengiriman data menggunakan POST, penggunaan variabel $_POST, serta proses validasi data menggunakan PHP.
+
+**Link Video:**
+
+https://youtu.be/CFQAkjvMwbU
+
+## 10. Pengumpulan PjBL 1
+
+Pengumpulan dilakukan melalui Assignment Kulino dengan menyertakan satu file PDF yang berisi:
+
+1. Identitas mahasiswa.
+2. Link repository GitHub.
+3. Link website Buku Tamu Digital V2.
+4. Link video demonstrasi YouTube.
+
+**Repository GitHub:**
+
+https://github.com/MYazid6661/buku-tamu-pjbl1
+
+**Website Online:**
+
+http://buku-tamu-yazid.nfy.fyi/buku-tamu%202/
+
+**Video YouTube:**
+
+https://youtu.be/CFQAkjvMwbU
+
+---
+
+## Penutup
+
+Proyek Buku Tamu Digital V2 dibuat sebagai penerapan materi Pemrograman Web Dasar, khususnya penggunaan HTML, CSS, PHP, metode POST, dan validasi data. Melalui proyek ini, mahasiswa dapat memahami proses pengiriman dan pengolahan data formulir melalui pemrograman web.
